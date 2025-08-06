@@ -1,0 +1,31 @@
+<p>formulaire-inscription works!</p>
+
+<form #form="ngForm" (ngSubmit)="onSubmit(form)">
+    <label>nom:</label>
+    <input name="nom" ngModel required><br>
+
+    <label>prenom:</label>
+    <input name="prenom" ngModel required><br>
+
+    <label>email:</label>
+    <input name="email" ngModel required><br>
+
+    <label>numero:</label>
+    <input name="numero"  pattern="^\d{9}$" ngModel required><br>
+
+    <label>password:</label>
+    <input name="password"  pattern="^\d{6}$" ngModel required><br>
+    <div>
+        <label>role:</label>
+         <select name="role" ngModel required>
+            <option value=""> selectionnez un role</option>
+            <option value="administrateur">administrateur</option>
+            <option value="partenaire">partenaire</option>
+            <option value="client">client</option>
+            <option value="employer">employer</option>
+         </select>
+    </div>
+    <button type="submit">S'inscrire</button>
+</form>
+
+
